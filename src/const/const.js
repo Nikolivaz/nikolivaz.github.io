@@ -182,6 +182,23 @@ export const projects = [
     ],
   },
   {
+    img: "../../../img/DASH-Cantantes.png",
+    title: "Artistas Argentinos",
+    link: "https://app.powerbi.com/view?r=eyJrIjoiZDNlOGI0MGItMDU3Ny00MmE1LTkzZGEtZTYwOTg1Nzg2MjdjIiwidCI6ImIyNzg4MzIxLWFjYjgtNDc4OC04NmUzLThhYTQ1M2U1NDkyMiIsImMiOjR9",
+    description: `Proyecto experimental dónde se exploran distintos artistas argentinos por género musical, se obtienen álbumes y canciones.`,
+    technologies: [
+      {
+        icon: IconKeys.powerbi,
+      },
+      {
+        icon: IconKeys.excel,
+      },
+      {
+        icon: IconKeys.fabric,
+      },
+    ],
+  },
+  {
     img: "../../../img/DASH-Compras.png",
     title: "Análisis de Compras por Status",
     link: "https://app.powerbi.com/view?r=eyJrIjoiZTFjYzJmZGUtNjI0My00NmEwLWJjMmQtNWI0ZThjMGMyYjFlIiwidCI6ImIyNzg4MzIxLWFjYjgtNDc4OC04NmUzLThhYTQ1M2U1NDkyMiIsImMiOjR9",

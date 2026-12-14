@@ -127,7 +127,24 @@ export const soft_skills = [
 ];
 
 export const projects = [
-    {
+  {
+    img: "../../../img/DASH-EmpleoRegistrado.png",
+    title: "CABA - Distribución del Empleo Formal",
+    link: "https://app.powerbi.com/view?r=eyJrIjoiMzI2MTBlMGItNDVkNi00ZGVlLWJmYjAtNTQxNDg3ZjY4OWVjIiwidCI6ImIyNzg4MzIxLWFjYjgtNDc4OC04NmUzLThhYTQ1M2U1NDkyMiIsImMiOjR9",
+    description: `Proyecto de visualización con un mapa interactivo personalizado y métricas sobre salario y empleo registrado en CABA.`,
+    technologies: [
+      {
+        icon: IconKeys.powerbi,
+      },
+      {
+        icon: IconKeys.excel,
+      },
+      {
+        icon: IconKeys.fabric,
+      },
+    ],
+  },
+  {
     img: "../../../img/DASH-Sales.png",
     title: "KPIs Coffee Store",
     link: "https://app.powerbi.com/view?r=eyJrIjoiNWY5NDIzMmItMGJjZi00OTAzLWI5MjItNGUzZDAxYmQyNDkxIiwidCI6ImIyNzg4MzIxLWFjYjgtNDc4OC04NmUzLThhYTQ1M2U1NDkyMiIsImMiOjR9",
